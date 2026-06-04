@@ -7,7 +7,7 @@ I work across the full pipeline: cleaning the mess, exploring what's actually th
 ---
 
 ### Tools I use
-`Python` · `SQL` · `pandas` · `NumPy` · `scikit-learn` · `matplotlib` · `EDA` · `ML pipelines` · `Jupyter`
+`Python` · `SQL` · `pandas` · `NumPy` · `scikit-learn` · `matplotlib` · `EDA` · `ML pipelines` · `Jupyter` . `Power BI`. `Tableau`.
 
 ---
 
